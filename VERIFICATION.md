@@ -26,6 +26,6 @@ Python 3.12.3, PyTorch 2.16.0 (CPU), pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4, 
 - Compression on a 3x224x224 float32 tensor: zlib level 1 gave 0.93 of original size on random data and 0.62 on smooth data at 12 to 16 ms; lz4 gave about 1.00 at 0.2 to 0.3 ms. These fall inside the guide's ranges.
 
 ## Not run by the author
-- Python 3.13 and 3.14, and PyTorch 2.11 to 2.15. The CI matrix covers them; check its first run.
+- Python 3.13 and 3.14, and PyTorch 2.11 to 2.15. The guide reports them as tested; they have not been re-run for this repo.
 - The Python 3.14.2 memory column in section 2.1.
 - DDP on GPUs with NCCL. The tested path is Gloo on CPU.

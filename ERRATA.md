@@ -18,4 +18,4 @@ Corrections to the guide, found while building and testing this repo. Each entry
 **Status:** correct in the next PDF update (edition 1.1).
 
 ## Reporting an error
-Open an issue using the "Guide error" template, with your Python, PyTorch, Django, pymemcache and Memcached versions.
+Open an issue with your Python, PyTorch, Django, pymemcache and Memcached versions.
