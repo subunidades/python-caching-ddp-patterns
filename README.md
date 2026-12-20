@@ -34,7 +34,7 @@ git clone https://github.com/subunidades/python-caching-ddp-patterns
 cd python-caching-ddp-patterns
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
-docker compose up -d        # Memcached 1.6.24 with 8 MB item limit
+docker compose up -d        # Memcached 1.6.24, default 1 MB item limit
 pytest -m "not slow"        # fast tests
 pytest                      # includes the 2-process DDP run
 ```
@@ -89,7 +89,7 @@ scripts/         train_ddp.py (launched with torchrun)
 examples/        settings snippets to copy into your project
 benchmarks/      scripts that reproduce the guide's tables
 tests/           pytest suite, 22 tests (Memcached tests skip when no server is running)
-docker-compose.yml   Memcached with -I 8m and -c 1024
+docker-compose.yml   Memcached 1.6.24 (default item limit, -c 1024)
 RULES.md         one-page summary of every rule in the guide
 ERRATA.md        corrections to the guide
 VERIFICATION.md  what was tested, on which versions

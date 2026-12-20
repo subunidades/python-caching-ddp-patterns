@@ -24,7 +24,7 @@ Everything in the guide was run by the author. This file records where. Scripts 
 | `set_epoch` changes the shuffle each epoch (4.1) | Sandbox |
 
 ## This repo's pytest suite (22 tests)
-Written to cover the same examples and claims in one runnable suite. All 22 pass on the sandbox environment above (Python 3.12.3, PyTorch 2.16.0 CPU, live Memcached started with `-m 256 -I 8m -c 1024`).
+Written to cover the same examples and claims in one runnable suite. All 22 pass on the sandbox environment above (Python 3.12.3, PyTorch 2.16.0 CPU, live Memcached started with `-m 256 -c 1024`, the default item limit).
 
 | Guide claim | Section | Test |
 |---|---|---|
