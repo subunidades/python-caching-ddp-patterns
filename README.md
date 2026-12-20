@@ -1,8 +1,17 @@
 # Python, Caching and Distributed Training: Design Patterns
 
 [![tests](https://github.com/subunidades/python-caching-ddp-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/subunidades/python-caching-ddp-patterns/actions)
-![python](https://img.shields.io/badge/python-3.12%20|%203.13%20|%203.14-blue)
-![license](https://img.shields.io/badge/code-MIT-green)
+![python](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-3776AB?logo=python&logoColor=white)
+![pytorch](https://img.shields.io/badge/PyTorch-2.11%E2%80%932.16-EE4C2C?logo=pytorch&logoColor=white)
+![django](https://img.shields.io/badge/Django-6.1.4-092E20?logo=django&logoColor=white)
+![memcached](https://img.shields.io/badge/Memcached-1.6.24-4C9BE0)
+![pymemcache](https://img.shields.io/badge/pymemcache-4.0.0-blue)
+![lz4](https://img.shields.io/badge/lz4-4.4.5-blue)
+![tests](https://img.shields.io/badge/tests-21-brightgreen)
+[![license](https://img.shields.io/github/license/subunidades/python-caching-ddp-patterns)](LICENSE)
+[![last commit](https://img.shields.io/github/last-commit/subunidades/python-caching-ddp-patterns)](https://github.com/subunidades/python-caching-ddp-patterns/commits)
+[![issues](https://img.shields.io/github/issues/subunidades/python-caching-ddp-patterns)](https://github.com/subunidades/python-caching-ddp-patterns/issues)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 Runnable companion code for the reference guide **Python, Caching and Distributed Training: Design Patterns**: twelve short, tested patterns for the Python object model, Memcached caching, and PyTorch training.
 
