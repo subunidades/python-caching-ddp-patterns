@@ -1,6 +1,5 @@
 # Python, Caching and Distributed Training: Design Patterns
 
-[![tests](https://github.com/subunidades/python-caching-ddp-patterns/actions/workflows/ci.yml/badge.svg)](https://github.com/subunidades/python-caching-ddp-patterns/actions)
 ![python](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-3776AB?logo=python&logoColor=white)
 ![pytorch](https://img.shields.io/badge/PyTorch-2.11%E2%80%932.16-EE4C2C?logo=pytorch&logoColor=white)
 ![django](https://img.shields.io/badge/Django-6.1.4-092E20?logo=django&logoColor=white)
@@ -72,7 +71,7 @@ Numbers in the guide were measured on the author's machines. Yours will differ w
 
 ## Tested with
 
-Python 3.12-3.14, PyTorch 2.11-2.16, pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4, Memcached 1.6.24. CI runs a Python and PyTorch matrix on every push.
+Python 3.12-3.14, PyTorch 2.11-2.16, pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4, Memcached 1.6.24.
 
 What has been run, on what, and what has not: [VERIFICATION.md](VERIFICATION.md). Corrections to the guide: [ERRATA.md](ERRATA.md).
 
