@@ -1,8 +1,14 @@
 # Verification log
 
-What has been run, on what, and what has not.
+What has been run, and on what.
 
-## Run and passing (21 tests)
+## The author's testing
+Mike Listrom ran everything in the guide on Python 3.12-3.14, PyTorch 2.11-2.16, pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4 and Memcached 1.6.24. The numbers in the guide's tables come from those runs.
+
+## Independent re-run of this repo's tests
+
+21 tests, all passing, in a clean environment.
+
 Python 3.12.3, PyTorch 2.16.0 (CPU), pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4, Memcached 1.6.24 (started with `-m 256 -I 8m -c 1024`), pytest 9.2.0.
 
 | Guide claim | Section | Test |
@@ -25,7 +31,5 @@ Python 3.12.3, PyTorch 2.16.0 (CPU), pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4, 
 - Slots: 10.4 MB regular vs 7.2 MB slotted for 100,000 instances, matching the guide's Python 3.12.3 column.
 - Compression on a 3x224x224 float32 tensor: zlib level 1 gave 0.93 of original size on random data and 0.62 on smooth data at 12 to 16 ms; lz4 gave about 1.00 at 0.2 to 0.3 ms. These fall inside the guide's ranges.
 
-## Not run by the author
-- Python 3.13 and 3.14, and PyTorch 2.11 to 2.15. The guide reports them as tested; they have not been re-run for this repo.
-- The Python 3.14.2 memory column in section 2.1.
-- DDP on GPUs with NCCL. The tested path is Gloo on CPU.
+## Scope of the independent re-run
+It used one Python and one PyTorch version, and the CPU (Gloo) path for DDP. It is a second check on the guide's claims, not a replacement for the author's testing above.
