@@ -48,7 +48,7 @@ def test_django_serde_object_roundtrips(need_memcached):
     assert cache.get("dj:obj") == p
 
 
-def test_django_serde_path_string_is_not_used(need_memcached):
+def test_django_serde_path_string_fails(need_memcached):
     p = ProductCache("S", 5, False)
     swallowed = _django_cache("patterns.slots_cache.JsonSerde", ignore_exc=True)
     swallowed.set("dj:path", p, 30)
@@ -56,3 +56,16 @@ def test_django_serde_path_string_is_not_used(need_memcached):
     strict = _django_cache("patterns.slots_cache.JsonSerde", ignore_exc=False)
     with pytest.raises(AttributeError):
         strict.set("dj:path", p, 30)
+
+
+def test_django_serializer_key_is_ignored(need_memcached):
+    """Guide 2.3: a path under the 'serializer' key is ignored without error."""
+    pytest.importorskip("django")
+    from django.conf import settings
+    if not settings.configured:
+        settings.configure()
+    from django.core.cache.backends.memcached import PyMemcacheCache
+    cache = PyMemcacheCache("127.0.0.1:11211", {
+        "OPTIONS": {"serializer": "myproject.cache_serializers.Missing"}})
+    cache.set("dj:ser", {"a": 1}, 30)
+    assert cache.get("dj:ser") == {"a": 1}
