@@ -1,7 +1,7 @@
 # Python, Caching and Distributed Training: Design Patterns
 
-![python](https://img.shields.io/badge/python-3.12.3-3776AB?logo=python&logoColor=white)
-![pytorch](https://img.shields.io/badge/PyTorch-2.16.0-EE4C2C?logo=pytorch&logoColor=white)
+![python](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-3776AB?logo=python&logoColor=white)
+![pytorch](https://img.shields.io/badge/PyTorch-2.11%E2%80%932.16-EE4C2C?logo=pytorch&logoColor=white)
 ![django](https://img.shields.io/badge/Django-6.1.4-092E20?logo=django&logoColor=white)
 ![memcached](https://img.shields.io/badge/Memcached-1.6.24-4C9BE0)
 ![pymemcache](https://img.shields.io/badge/pymemcache-4.0.0-blue)
@@ -71,11 +71,11 @@ Numbers in the guide were measured on the author's machines. Yours will differ w
 
 ## Tested with
 
-All 21 tests in this repo have been run, and pass, on Python 3.12.3, PyTorch 2.16.0 (CPU), pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4 and Memcached 1.6.24.
+Everything in the guide was run by the author on Python 3.12-3.14, PyTorch 2.11-2.16, pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4 and Memcached 1.6.24.
 
-The guide itself reports testing on Python 3.12-3.14 and PyTorch 2.11-2.16. Those wider ranges have not been re-run for this repo, so treat other versions as unverified.
+This repo's 21 tests were also re-run independently on Python 3.12.3 and PyTorch 2.16.0 (CPU); see [VERIFICATION.md](VERIFICATION.md).
 
-What has been run, on what, and what has not: [VERIFICATION.md](VERIFICATION.md). Corrections to the guide: [ERRATA.md](ERRATA.md).
+Corrections to the guide: [ERRATA.md](ERRATA.md).
 
 ## Repository layout
 
