@@ -6,7 +6,7 @@
 ![memcached](https://img.shields.io/badge/Memcached-1.6.24-4C9BE0)
 ![pymemcache](https://img.shields.io/badge/pymemcache-4.0.0-blue)
 ![lz4](https://img.shields.io/badge/lz4-4.4.5-blue)
-![tests](https://img.shields.io/badge/tests-21-brightgreen)
+![tests](https://img.shields.io/badge/tests-22-brightgreen)
 [![license](https://img.shields.io/github/license/subunidades/python-caching-ddp-patterns)](LICENSE)
 [![last commit](https://img.shields.io/github/last-commit/subunidades/python-caching-ddp-patterns)](https://github.com/subunidades/python-caching-ddp-patterns/commits)
 [![issues](https://img.shields.io/github/issues/subunidades/python-caching-ddp-patterns)](https://github.com/subunidades/python-caching-ddp-patterns/issues)
@@ -71,11 +71,15 @@ Numbers in the guide were measured on the author's machines. Yours will differ w
 
 ## Tested with
 
-Everything in the guide was run by the author on Python 3.12-3.14, PyTorch 2.11-2.16, pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4 and Memcached 1.6.24.
+The author ran everything in the guide in three environments, all with pymemcache 4.0.0, lz4 4.4.5, Django 6.1.4 and Memcached 1.6.24:
 
-This repo's 21 tests were also re-run independently on Python 3.12.3 and PyTorch 2.16.0 (CPU); see [VERIFICATION.md](VERIFICATION.md).
+| Environment | Python | PyTorch | Backend |
+|---|---|---|---|
+| Sandbox | 3.12.3 | 2.16.0 | CPU, gloo |
+| GitHub Codespaces | 3.14.2 | 2.16.0 (CPU) | CPU, gloo |
+| Kaggle, 2 x Tesla T4 | 3.13.16 | 2.11.0 (CUDA 13.0) | GPU, nccl |
 
-Corrections to the guide: [ERRATA.md](ERRATA.md).
+Details of what ran where: [VERIFICATION.md](VERIFICATION.md). Corrections to the guide: [ERRATA.md](ERRATA.md).
 
 ## Repository layout
 
@@ -84,7 +88,7 @@ patterns/        importable code for Parts 1 to 3
 scripts/         train_ddp.py (launched with torchrun)
 examples/        settings snippets to copy into your project
 benchmarks/      scripts that reproduce the guide's tables
-tests/           pytest suite, 21 tests (Memcached tests skip when no server is running)
+tests/           pytest suite, 22 tests (Memcached tests skip when no server is running)
 docker-compose.yml   Memcached with -I 8m and -c 1024
 RULES.md         one-page summary of every rule in the guide
 ERRATA.md        corrections to the guide

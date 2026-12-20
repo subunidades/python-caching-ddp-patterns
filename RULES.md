@@ -13,7 +13,8 @@
 - `__slots__` removes the per-instance `__dict__` and `__weakref__`; base classes must be slotted too; undeclared attributes cannot be added.
 - Memcached stores bytes, so slots save no server memory.
 - Pickle: trusted caches only, use `HIGHEST_PROTOCOL` (protocol 0 fails on bare slots). JSON: one flag per type. Put a version in the key.
-- Django: pass a serde *object* as `serde` in `OPTIONS`. A path string breaks every call: with `ignore_exc` it is swallowed and nothing is cached; without it you get `AttributeError` (see ERRATA.md).
+- Django: pass a serde *object* as `serde` in `OPTIONS`. A `serializer` path is ignored without error.
+- Related trap: a path string given as `serde` is not ignored. It raises `AttributeError`, or with `ignore_exc` nothing is ever cached.
 
 ## Part 3. Caching PyTorch tensors
 - Create the client inside `__getitem__` so each DataLoader worker owns its connection.
