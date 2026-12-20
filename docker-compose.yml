@@ -1,0 +1,7 @@
+# -I 8m lifts the 1 MB item limit; -c keeps connections above the DataLoader worker count.
+services:
+  memcached:
+    image: memcached:1.6.24
+    command: ["memcached", "-m", "256", "-I", "8m", "-c", "1024"]
+    ports:
+      - "11211:11211"

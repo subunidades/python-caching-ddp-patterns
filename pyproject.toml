@@ -1,0 +1,13 @@
+[project]
+name = "python-caching-ddp-patterns"
+version = "1.0.0"
+description = "Runnable companion code for Python, Caching and Distributed Training: Design Patterns"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["patterns"]
+
+[tool.pytest.ini_options]
+markers = ["slow: launches multi-process torchrun jobs"]
+pythonpath = ["."]
